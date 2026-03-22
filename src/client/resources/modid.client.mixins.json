@@ -1,0 +1,13 @@
+{
+	"required": true,
+	"package": "com.example.mixin.client",
+	"compatibilityLevel": "JAVA_21",
+	"client": [
+		"AbstractContainerScreenAccessor",
+		"AbstractContainerScreenRenderMixin",
+		"LightTextureMixin"
+	],
+	"injectors": {
+		"defaultRequire": 1
+	}
+}
