@@ -5,7 +5,9 @@
 	"client": [
 		"AbstractContainerScreenAccessor",
 		"AbstractContainerScreenRenderMixin",
-		"LightTextureMixin"
+		"ItemInHandRendererMixin",
+		"LightTextureMixin",
+		"OptionsScreenMixin"
 	],
 	"injectors": {
 		"defaultRequire": 1
